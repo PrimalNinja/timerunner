@@ -1,0 +1,409 @@
+====================
+= release notes:   =
+====================
+
+
+2010-7-30
+
+done	- researching what the code is doing
+done	- create xml structure for export
+done	- 3 icons (start and stop and application icon)
+
+2010-8-2
+
+done	- finish installer (create logs and data folders)
+done	- drag and drop activities between tasks
+done	- stop
+done	- start
+done	- quit
+done	- minimize to taskbar
+done	- create project
+done	- rename project
+done	- create task
+done	- rename task
+
+2010-8-3
+
+done	- delete project (with confirmation)
+done	- delete task
+
+2010-8-5
+
+done	- prevent timerunner from running more than once
+done	- minimize to system tray
+done	- change icon depending on whether active or not
+done	- prevent timerunner from tracking itself
+done	- inactivity is detected (3 minutes at present)
+
+2010-8-7
+
+done	- track individual time blocks per day
+done	- time frame formatted as hh:nn:ss
+done	- rename timerunner as timerunner desktop
+done	- settings configurable via config file
+done	- sorting listviews
+done	- expiry date ( 30 days )
+done	- export
+done	- activity notes
+done	- context sensitive menus/toolbar
+done	- report
+
+2010-8-8
+
+done	- add projecttotal, tasktotal and activitytotal to the xml
+done	- add blocksize to blockkey so that we can switch between blocksizes at will
+done	- added times to first time/last time
+done	- dummy login form
+done	- save data in a directory
+done	- load data
+done	- reassociate window handles by caption after load
+done	- save the data based on a configurable timer
+done	- encrypt stored data
+
+2010-8-9
+
+done	- when return from idle time popup a dialog and create an activity within unassigned for the idle time
+done	- copyright notice
+
+2010-8-9
+
+done	- bug: grid refresh to automatically see form caption changes
+done	- configurable autosave period
+
+2010-8-31
+
+done	- inactivity prompt is included in the total idle time now (might fix the idle bug issue)
+done	- make scrolling better with large amounts of data
+done	- fix grid select bug with left over highlighted row
+
+
+2010-9-1
+
+done	- fix tree highlight
+done	- drag icon is nicer now
+done	- tidied up xml loading, refreshing
+done	- cant drag a node unless select it first before dragging
+done	- multiselect
+done	- sort dates as a date, not a string - now displayed in yyyy/mm/dd hh:nn:ss format
+done	- unassigned grid refresh is annoying - improved it a bit
+
+
+2010-9-2
+
+done    - sort dates by control panel assigned type in listViews
+done	- change "Duration" heading in listView to "Total Duration"
+done	- cut & paste of activities
+done	- tree is expanded by default
+
+2010-9-6
+
+done	- don't add time to existing activites if there is a caption change (this is the new solution for old exception list)
+done	- modal forms (including dialogs) should turn off the timer
+done	- create an exception list - exceptions do not combine times, but rather create new unassigned activities by default
+done	- create an "ignore list" - activities are ignored in the lists as well as the report
+done	- add cut & paste to right click menu 
+
+2010-9-7
+
+done	- drag anything to the tree whitespace gives an error
+done	- have ability to add manual activities
+done	- make tree expanded by default
+
+2010-9-12
+
+done	- when idle dialog shows, hide the main window, don't show the window after choosing idle activity
+done	- idle time return, have ability to add comment.  Have option to return to idle. 
+done	- return from idle: the add activity task form is used for returning from idle however when returning from idle, the date & times are readonly and pre-populated 
+done	- make login form with just company name and user name (defaults to pc name)
+done	- <companyname> and <username> now present in the report xml
+done	- maybe a way to start inactivity manually? (no icon)
+
+
+2010-9-13
+
+done	- fixed drag tree bug when a task was selected
+done	- put an icon in the force inactivity toolbar button
+done	- new splash screen image 167x167 pixels
+done	- return from idle and split activity: split button is present to optionally allow the idle time to be split into multiple activities
+done	- added company name to the reports
+done	- if the inactivity timer is not acted upont for 30 seconds it goes back to sleep
+done	- changed reinactity delay to 2 second (from 5), seems fine for both manual and automatic inactitivy
+done	- rearranged toolbar a bit, inactivity at front
+done	- deleting projects/tasks now expands the tree
+done	- new expand all toolbar button
+done	- returning from inactivity in the systemtray brings the form to the left of the screen
+
+2010-9-14
+
+done	- fixed the remove button on the split form so it doesn't give an index out of bounds error
+done	- manual add task should automatically close after 30 seconds also like inactity
+done	- rightclick and split an existing activity goes straight to the split activity form
+done	- adjusted login form
+done	- about box has image now
+done	- about box automatically closes after 30 seconds of inactivity
+done	- turned encryption back on
+
+2010-9-16
+
+done	- fixed truncated unallocated time warning on the split form
+done	- fixed regular but temporary freezing of full window scanning by optimising it so it doesn't continuously scan
+done	- activity history is shown in the status bar (can double-click it for alternate display so that you can pinpoint the exact historical items you need)
+done	- activity id is shown in the activity lists so that the statusbar popup can be related to individual historical activities 
+	  eg: Run    ==>    Untitled - Notepad    ==>    Save As    ==>    test3.txt - Notepad
+	      we can pinpoint specifically which "Untitled - Notepad" we need
+
+2010-9-17
+
+done	- fix: make sure that there are no duplicate task names within a project and no duplicate project names
+done	- processing of rules (manual and automatic)
+done	- loading & saving of rules
+done	- run rules and edit rules toolbar and menu items
+
+2010-9-20
+
+done	- rules editor
+done	- icons for runrules and editrules toolbar
+done	- fixed missing time tracking bug (to do with creating new activities when a window is renamed)
+done	- encryption/decryption speed increase
+done	- fixed many of the tab orders
+done	- ability to view activities for a week ending (defaults to current week)
+done	- a third tab under unassigned for "short activities" (i.e. low-duration activities)
+
+2010-9-20B
+
+done	- load and save of lists
+done	- data is saved in multiple files
+done	- change the activity type list to a collection (from a delimetered string)
+done	- refactored window tracking and activity tracking code so that we don't waste activity IDs from the window tracking
+done	- maintenance of the exception list
+done	- maintenance of the ignore list
+done	- ability to maintain the activity type list
+done	- cancel (esc key) now works on most dialogs
+done	- improve the exit, minimise options to a custom dialog
+done	- fixed setting defaults and enforced minimums
+done	- options form
+done	- fix: sometimes there is no start or end date and the period is 0
+done	- fix: dragging unassigned items onto unassigned gives error
+done	- rules editor now has up and down arrows for changing priorities
+done	- fix: during inactivity if you exit the app, you lost the total inactivity time, maybe it should save as a default inactivity without prompting
+done	- new app icon
+done	- critical: double-clicking systray when it is minimised fucks it up
+done	- critical: maximising stuffs up hiding and minimising
+
+2010-9-22
+
+done	- renamed application from TimeRunner Desktop to TimeRunner Professional
+done	- improved the way history works so it doesn't corrupt it's parents - but it means we now have a running limited history timeline
+	  (configurable in the .cfg file for now as TRACKEDWINDOWHISTORY - note: must delete the history XMLs if deleting/replacing the data XML)
+done	- in the hide form error trap, i now re-enable the toolbar - was related to minimising (especially in windows 7)
+done	- fixed the rules editor so the up and down buttons make the form dirty and also are not enabled if there is no selection
+done	- changed the icons on the exit form so exit is red, and cancel is green
+done	- ability to show and hide timerunner from the activity lists (added to the options form)
+done	- added an activity count to tasks in the tree and tabs, project and task names cannot contain [] so we substitue () automatically
+done	- debug mode turned off so it is fast now
+done	- splitter position is remembered per user
+
+2010-10-20
+
+done	- new show all activities radio button (because after a week of not using TR we thought all activities were gone, but they are there in the past) 
+	  it allows easy switching between all or a week view
+done	- if OK on the options form, the main form refreshes now
+done	- fixed the encryption so that it works with all characters in the characters set, now encryption type 2
+
+2010-10-21
+
+done	- Hide the second and third button.  Make this configurable in admin cfg file “Enable Stop/Start”.
+done	- Hide Exit button from exit dialog.  Make this configurable via the cfg
+done	- data is saved now before terminating application so that you don't loose data if application termination is forced (task manager/shutdown)
+done	- allow in options to rename Projects to MyMatters for instance and Tasks to Matters... Or MyWorkspace. Add this to the admin cfg.
+done	- In config, have a maxinactivity setting that allows to enter 0 and 24.  Default to 16.
+		•	If more than configured amount, silently discard idle time completely.
+		•	Add friendly welcome message when return.  “Welcome back  <<INSERT NAME>>.  Please ensure you have added tasks you may have forgotten”.  If possible, make configuration to not bug again and make configurable in Options.
+
+2010-10-24
+
+done	- In options, add the maxinactivity setting
+		•	Write option label to describe this.
+done	- modified reports to support renaming of projects and tasks
+done	- modified stylesheet appearance
+done	- moved nextid into metadata.xml file along with an openprojects list (projects currently cannot be closed though)
+
+done	- Move projects into separate XML files.
+done	- on idle dialog, after entering note, just push Enter key to make OK.  This will disallow multiline note fields. double-click activity sets focus to note
+done	- cancel button on login form is not displayed if hideexitbutton = true
+done	- open project
+done	- close project
+
+2010-10-25
+
+done	- Right click on an activity and have “Create Rule...”
+done	- Creating a master category and sub-category table.  Maintain these tables via options.  
+
+2010-10-26
+
+done	- In the Activity Form, In the middle section of the popup lists, make grid.  Suffixed these subcategories against activity in the activity lists.  Add new ummm subcategory editing field either above or below the note.  
+done	- For automatic idle and splitting activity, don’t show calendar and time.  Only show this for manual entry mode.  This reclaims some real-estate by just showing this as a small date field.
+
+2010-10-27
+
+done	- complete categories in the activity form
+done	- spliting time, can the time entry be improved to flow better
+		•	Helps with downward flow.  Don’t worry about going backwards.
+		•	Make the splitting time and note flow better.  Make it larger and perhaps place the duration and note fields directly under the activity/category grids.
+done	- Make rule automatically search across a combination of ACTIVITY and SUBCATEGORY
+done	- timeout in a year
+done	- IMPORTANT: 2 year activity is totally screwed in the time blocking
+
+2010-11-03
+
+done	- performance loading/saving a 2 year activity (8mb XML), make new XML every monday for activities only and close the previous week of activities
+done	- ability to browse different weeks (automatically loading activity XMLs)
+
+2010-11-04
+
+done	- fixed week key generation bug in relation to weeks that go over the end of a year
+done	- must stop tracking when viewing previous weeks
+done	- new back and forward button on the main form
+done	- inactivity now works regardless of period selected however, when returning from inactivity the user is shown the current period and it is added to the CURRENT period
+
+2010-11-05
+
+done	- online help index.html file now redirects to the website
+done	- Add Manual Activity should DEFAULT to the selected date on the main form
+done	- Add manual activity should be within the current period only, 
+done	- Manual activities cannot cross week boundaries
+
+2010-11-09
+
+done	- fix tab order of back and forward buttons and turn off tabindex on the period label on the toolbar
+done	- On startup of a timerunner client it will read a folder on a LAN (future can be a webservice) XML files, at this time manageddata.xml is done
+done	- two sections in tree, one for automatic projects/tasks, one for manual
+done	- don't show activity id prefixes, just the number is shown
+done	- Project data itself has to be separate xml (merge customer data with saved data).
+done	- removed ability to delet projects as it will cause issues with orphaned tasks
+done	- moving tasks between projects will cause issues when moving between periods - must be disallowed
+
+2010-11-09B
+
+done	- renamed Open and Close Project to Show and Hide Project so that there is no confusion with a future Close Project option
+done	- new synchronize data file menu option to syncronize 
+done	- added the synchronize location to the option form, and moved the timeblock size to the system tab
+done	- most operations don't yet work with the managed projects/tasks, ie: renaming, reporting, dragging etc must test and fix
+done	- deleting tasks will cause issues moving between periods: now we move activities to unassigned if they cannot match a project and task
+done	- fixed some of the context sensitive menus and changed New Projects/Tasks to New Personal Projects/Tasks
+done	- changed the arrow button images and exit/minimize/cancel button images
+done	- fixed, if the idle dialog is showing and you click the clock in the system tray an error is displayed
+
+2011-02-13
+
+done	- built 1.0.0 production release (180 days expiry)
+done	- built 1.0.0 demo release (60 days expiry)
+
+2011-03-17
+
+done	- fixed mfilesystem.fsdirectory when it had an error logged it but not cleared it causing add client (for example) upon first app load to give the wrong error message
+done	- fixed adding/removing category/subcategory on the activity editor form
+done	- provided a default category/subcategory for contact & location
+done	- fixed a couple of occurances in the registry class and filesystem class where resuming errors didn't clear the error, causing later errors to display the wrong message
+done	- made FULL and DEMO versions as conditional compilations (uses optDemo flag)
+
+2011-03-22
+
+done	- changed the in your face dialog when returning from idle to a standard windows notification in the taskbar-right.
+
+2011-03-25
+
+done	- added a basic wizard form to create a project, task and rule upon startup until they go OK on this wizard.
+
+
+====================
+= current todo:    =
+====================
+
+Prio.	Taskname.
+-----   ---------
+
+	(discuss)
+	
+	(testing)
+
+	- check: must ensure that all popups/dialogs etc turn off the timer when displayed
+	- check: all form taborders
+	
+	(bugs)
+
+
+	(tasks)
+
+	- Add online help to HELP menu.  Need to create online help.
+	- research if there is an API to detect if Windows is shutting down
+
+
+====================
+= future:          =
+====================
+
+	(bugs)	
+
+	- when autosave is there, it doesn't save the currently opened activity 
+	- idle time activities can cross the week boundary and although the total spanning time is stored in the XML, only the original week boundary time blocks are stored.
+	- fix: if start manual inactivity or return to inactivity then you can press buttons etc for 2 seconds while it's still becoming inactive again
+	- pasting branches of trees crashes, so it's disabled for now
+	- tree must click on the letters of the text
+	- maybe fix: listview allows hidden column to be resized
+	- activity editor doesn't honor the dirty state - intended because we want it to autoclose again if the user bumped their mouse
+	- on the rules editor, the up button is enabled when you are at the top, the down button is enabled when you are at the bottom
+
+	(enhancements)
+
+	- IMPORTANT: when the date changes over a period (aka week) and the user is working (ie: not idle), it doesn't tick over to the new period automatically so data is lost
+	- it should automatically change to next day? note: return from idle does anyway
+	- limitation: because we are using the standard inputbox, we must enter a space to clear a value (eg: a note)
+	- add more options to options form which are not accessible yet
+	- Provide an adapter (which is manually run or they can use a scheduler if they want perhaps) ‘trextract.exe’ that can read data from a specific database version (eg: sql server 2008) with a specific table structure we have defined into the XML files in the LAN folder. Customers then can choose to either manually create XML files or populate some database.  If a new customer that comes along with a database format we don’t currently have an adapter for (eg: oracle, mysql) we can create the necessary database creation script and adapter (all adapters will be 99% the same code)
+	- right click on tasktray icon to select EXIT, OUT TO LUNCH, ON THE PHONE etc.
+	- handle laptop suspending
+
+	- ability to delete projects
+	- dragging tasks between projects?
+	- store total activities per task within the project XML, remove the show all activities, add a task properties popup which can show summary details: actitity count for week as well as total count
+	- what is show all activities supposed to do now?
+	- automatic merge of: rules, categories, activity types
+	- admin utility to configure cfg, and maybe turn cfg into an xml?
+	- improve the display of history
+	- put the history size in the options (perhaps we can have system options tab)
+	- database drive it so we don't have to work with large datasets in memory (loading and saving is too slow)
+	- time spent on some forms, eg: maintenance and rules wizard are not tracked
+	- ability to archive to a location (new file from each monday)
+	- make tree expand based on mouse-over event
+	- make sure that all functionality is available in menus (either popup or the form menus) where applicable (ie: view parents)
+	- what to do if someone puts their clock forward and backward?
+	- handle daylight savings better
+	- ordering on export of projects/tasks for reports
+
+	- sql server or webservice support instead of local store
+	- task notes
+	- delete activity
+	- searching
+	- way to filter activities (a combobox of the activities will be good enough)
+	- history of merge / splits (audit log)
+	- maybe icon somewhere in the grid to indicate the activity is within the exception list or ignore list
+	- consider making the msgbox (in showmessage) automatically disappear if not actioned within a defined period
+	- maybe take small snapshots of windows so that activity history can show them visually
+	- Possibly come up with alternative activity ids, project ids, task ids: user definable – configurable in the administrative cfg.
+
+
+====================
+= code cleanup:    =
+====================
+
+
+====================
+= cancelled:       =
+====================
+
+
+====================
+= improvements:    =
+====================
+

@@ -1,0 +1,24 @@
+'contains managed projects and any other metadata.
+
+<jmf-tr>
+	<header>
+		<version>1</version>
+		<filetype>9</filetype>
+	</header>
+	<payload>
+
+		<projects>
+			<project>
+				<projectid></projectid>
+				<projectname></projectname>
+				<tasks>
+					<task>
+						<taskid></taskid>
+						<taskname></taskname>
+					</task>
+				</tasks>
+			</project>
+		</projects>
+
+	</payload>
+</jmf-tr>
